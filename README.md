@@ -85,4 +85,4 @@ JavaScript, MQTT.js, Chart.js, Tailwind CSS, Node.js, Model Context Protocol SDK
 ## Limits
 
 - History is kept in memory and clears when the page reloads.
-- The local WebSocket has no authentication, so run the MCP server only on a trusted network.
+- The local WebSocket has no authentication, but it only accepts connections from the same computer.

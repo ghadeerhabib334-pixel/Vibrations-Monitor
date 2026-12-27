@@ -35,7 +35,7 @@ let dashboardState = {
 
 // Initialize WebSocket server to communicate with dashboard
 function initWebSocketServer() {
-  wsServer = new WebSocketServer({ port: WS_PORT });
+  wsServer = new WebSocketServer({ host: '127.0.0.1', port: WS_PORT });
 
   wsServer.on('connection', (ws) => {
     console.error('Dashboard connected to MCP server');
